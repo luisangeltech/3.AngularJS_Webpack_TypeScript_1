@@ -1,0 +1,5 @@
+/**
+ * @license AngularJS v1.10.17-local+sha.5b494d9
+ * (c) 2010-2020 Google LLC. http://angularjs.org
+ * License: MIT
+ */

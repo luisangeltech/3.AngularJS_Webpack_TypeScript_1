@@ -1,3 +1,5 @@
+import template from './app.component.html';
+
 class AppController implements ng.IController {
     static $inject = ['$state'];
     constructor(public $state: ng.ui.IStateService) {
@@ -8,9 +10,9 @@ class AppController implements ng.IController {
 export class AppComponent implements ng.IComponentOptions {
     static NAME: string = 'appView';
     controller: any;
-    templateUrl: any;
+    template: string;
     constructor() {
         this.controller = AppController;
-        this.templateUrl = require('./app.component.html');
+        this.template = template;
     }
 }

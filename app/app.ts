@@ -2,7 +2,7 @@ import { module, element, bootstrap, ILogService } from 'angular';
 import '@uirouter/angularjs';
 import { AppComponent } from '../app/app.component';
 import { HomeComponent } from '../app/home/home.component';
-import './app.less';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 export let app = module('app', [
     'ui.router'

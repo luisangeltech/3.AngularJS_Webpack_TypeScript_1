@@ -1,5 +1,7 @@
+import template from './home.html';
+
 class HomeController implements ng.IController {
-    welcome:string='hello ng';
+    welcome: string = 'Hola, AngularJS + TypeScript';
     constructor() {
     }
 }
@@ -7,9 +9,9 @@ class HomeController implements ng.IController {
 export class HomeComponent implements ng.IComponentOptions {
     static NAME: string = 'homeView';
     controller: any;
-    templateUrl: any;
+    template: string;
     constructor() {
         this.controller = HomeController;
-        this.templateUrl = require('./home.html');
+        this.template = template;
     }
 }
