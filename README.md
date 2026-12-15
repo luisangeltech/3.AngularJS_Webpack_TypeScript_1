@@ -4,6 +4,15 @@ Aplicación cliente de ejemplo con AngularJS, TypeScript, UI-Router y Bootstrap.
 
 > Aunque MongoDB aparece en el nombre histórico del repositorio, aquí no hay servidor ni conexión a MongoDB: los datos se obtienen directamente de un archivo JSON público. La aplicación requiere conexión a Internet para cargar la lista.
 
+## Tecnologías relevantes
+
+- **AngularJS LTS** (`@brickhouse-tech/angular-lts@^1.10.16` bajo el alias `angular`)
+- **TypeScript `^5.9.3`**, **`ts-loader ^9.6.2`**, `@types/angular` y `@types/angular-ui-router`
+- **UI-Router (`@uirouter/angularjs ^1.1.2`)**
+- **Bootstrap `^5.3.9`**
+- **Webpack `^5.113.0`**, **webpack-cli `^7.3.3`**, **webpack-dev-server `^6.3.0`**, `mini-css-extract-plugin`, `css-loader` y `style-loader`
+- **Node.js `>=22.15`** y pruebas con `node --test`
+
 ## Requisitos
 
 - Node.js 22.15 o posterior
